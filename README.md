@@ -1,187 +1,189 @@
+English | [简体中文](README.zh-CN.md)
+
 # WorkBuddy Desktop Pet · WorkBuddy 桌面搭子
 
-![WorkBuddy Desktop Pet 宣传海报：薄荷星伴与蓝色小鱼陪伴工作](docs/images/workbuddy-poster.png)
+![WorkBuddy Desktop Pet promotional poster: 薄荷星伴 and 蓝色小鱼 keeping you company at work](docs/images/workbuddy-poster.png)
 
-让 WorkBuddy 的工作进度，变成桌面上看得见的陪伴。
+Turn WorkBuddy's work progress into companionship you can see on your desktop.
 
-为 **Windows 10 / 11 x64** 打造的 WorkBuddy 专用桌宠：任务进行时陪你工作，完成时提醒你，空闲时眨眼、招手、吃零食。通过会话胶囊查看任务、积分与本机用量，也可以一键回到 WorkBuddy 对话。
+A desktop pet made specifically for WorkBuddy on **Windows 10 / 11 x64**: it keeps you company while a task is running, reminds you when it finishes, and blinks, waves, and eats snacks when idle. Use the session capsule to view tasks, points, and local usage, or jump back to a WorkBuddy conversation with one click.
 
-[下载 Windows 最新版](https://github.com/Yujianrx/workbuddy-desktop-pet/releases/latest) · [安装与连接](#安装与首次连接) · [操作指南](#怎么使用) · [常见问题](#常见问题) · [自制角色](docs/materials.md)
+[Download the latest Windows version](https://github.com/Yujianrx/workbuddy-desktop-pet/releases/latest) · [Installation and connection](#installation-and-first-connection) · [Usage guide](#how-to-use) · [FAQ](#faq) · [Custom characters](docs/materials.md)
 
 <p align="center">
-  <img src="src/workbuddy_pet/assets/default_pet/actions/click_wave.gif" width="260" alt="薄荷星伴完整挥手动作：抬手、招手并放下手臂">
+  <img src="src/workbuddy_pet/assets/default_pet/actions/click_wave.gif" width="260" alt="Full waving animation of 薄荷星伴: raises a hand, waves, and lowers the arm">
 </p>
-<p align="center"><strong>薄荷星伴 · 跟着任务工作，也会回应你的点击</strong></p>
+<p align="center"><strong>薄荷星伴 · Works along with your tasks, and responds to your clicks</strong></p>
 
-## 动起来的桌面搭子
+## An animated desktop companion
 
-| 待机 · 自然眨眼 | 工作 · 坐姿使用电脑 | 休闲 · 玩手机 |
+| Idle · natural blinking | Working · sitting at a computer | Leisure · using a phone |
 | :---: | :---: | :---: |
-| <img src="src/workbuddy_pet/assets/default_pet/actions/idle.gif" width="220" alt="薄荷星伴待机眨眼GIF"> | <img src="src/workbuddy_pet/assets/default_pet/actions/working.gif" width="220" alt="薄荷星伴坐在电脑前工作GIF"> | <img src="src/workbuddy_pet/assets/default_pet/actions/leisure_phone.gif" width="220" alt="薄荷星伴坐姿玩手机GIF"> |
+| <img src="src/workbuddy_pet/assets/default_pet/actions/idle.gif" width="220" alt="GIF of 薄荷星伴 blinking while idle"> | <img src="src/workbuddy_pet/assets/default_pet/actions/working.gif" width="220" alt="GIF of 薄荷星伴 sitting at a computer working"> | <img src="src/workbuddy_pet/assets/default_pet/actions/leisure_phone.gif" width="220" alt="GIF of 薄荷星伴 sitting and using a phone"> |
 
-以上均直接引用程序内置的原始 GIF，展示角色动作，**不是 WorkBuddy 真实任务联动录屏**。默认套装为薄荷星伴 **2.0.0**，共 **16 段 720×720 透明 GIF**，包含待机、6种其他任务状态、4种点击互动、4种休闲动作和挠头。所有动作每段16帧，保留作者原始画面及时序；待机4.61秒，其他2.25–3.16秒。
+All of the above directly reference the original GIFs built into the program and show the character's animations; they are **not screen recordings of real task linkage with WorkBuddy**. The default set is 薄荷星伴 **2.0.0**, with **16 transparent 720×720 GIFs** in total, including idle, 6 other task states, 4 click interactions, 4 leisure animations, and head scratching. Every animation has 16 frames, keeping the author's original frames and timing; idle is 4.61 seconds, and the others are 2.25–3.16 seconds.
 
-### 新增套装：蓝色小鱼
+### New set: 蓝色小鱼
 
-<img src="src/workbuddy_pet/assets/blue_fish/actions/click_wave.gif" width="220" alt="蓝色小鱼挥手GIF">
-<img src="src/workbuddy_pet/assets/blue_fish/actions/working.gif" width="220" alt="蓝色小鱼工作GIF">
+<img src="src/workbuddy_pet/assets/blue_fish/actions/click_wave.gif" width="220" alt="GIF of 蓝色小鱼 waving">
+<img src="src/workbuddy_pet/assets/blue_fish/actions/working.gif" width="220" alt="GIF of 蓝色小鱼 working">
 
-蓝色小鱼当前为1.0.1，完整16组720×720透明GIF，每段16帧，包括吃酸菜鱼。思考采用用户更新的手部眼神版（3.06秒），其他动作2.72秒。角色页可在全部内置套装间切换；更新保持当前角色选择。新套装由用户提供并授权本项目发布，原包未声明通用再分发许可，见[蓝色小鱼素材说明](licenses/blue-fish/NOTICE.txt)。
+蓝色小鱼 is currently at 1.0.1, with a complete set of 16 transparent 720×720 GIFs of 16 frames each, including eating 酸菜鱼 (pickled cabbage fish). Thinking uses the hand-and-gaze version updated by the user (3.06 seconds), and the other animations are 2.72 seconds. The character page can switch between all built-in sets; updates keep the current character selection. The new set was provided by the user and authorized for release with this project; the original package does not declare a general redistribution license. See the [蓝色小鱼 asset notice](licenses/blue-fish/NOTICE.txt).
 
-### 新增套装：白发龙角女仆
+### New set: 白发龙角女仆
 
-<img src="src/workbuddy_pet/assets/dragon_maid/actions/idle.gif" width="220" alt="白发龙角女仆盘腿坐待机GIF">
-<img src="src/workbuddy_pet/assets/dragon_maid/actions/idle_bow.gif" width="220" alt="白发龙角女仆鞠躬GIF">
+<img src="src/workbuddy_pet/assets/dragon_maid/actions/idle.gif" width="220" alt="GIF of 白发龙角女仆 sitting cross-legged while idle">
+<img src="src/workbuddy_pet/assets/dragon_maid/actions/idle_bow.gif" width="220" alt="GIF of 白发龙角女仆 bowing">
 
-第三套内置角色当前为1.0.1：20个动作标识、每段30帧，完整保留用户提供的720×720透明GIF。按用户选择，以盘腿坐作为基础待机，思考复用于工作；闲置时还会随机睡觉、鞠躬、挠头和播放休闲动作。更新保留现有角色，可在右键“角色”中切换。素材由用户授权本项目发布，其他使用需另行授权，见[素材署名](src/workbuddy_pet/assets/dragon_maid/ATTRIBUTION.md)。
+The third built-in character is currently at 1.0.1: 20 animation identifiers, 30 frames each, fully preserving the transparent 720×720 GIFs provided by the user. At the user's choice, sitting cross-legged is the base idle, and thinking is reused for working; when idle, it also randomly sleeps, bows, scratches its head, and plays leisure animations. Updates keep existing characters, which can be switched in the right-click “角色” menu. The assets were authorized by the user for release with this project; other uses require separate authorization. See the [asset attribution](src/workbuddy_pet/assets/dragon_maid/ATTRIBUTION.md).
 
-从v0.7.2起，龙女使用专用拎起与放下动作：短按继续招手等互动，开始拖动时拎起，保持悬空，松开后放下；提前松开会从对应姿势衔接。其他角色继续使用原有拖动效果。
+Starting from v0.7.2, 龙女 uses dedicated lift and put-down animations: a short press still triggers waving and other interactions, dragging lifts her up, she stays suspended while held, and she is put down when released; releasing early transitions from the corresponding pose. Other characters keep the original drag effect.
 
-<img src="src/workbuddy_pet/assets/dragon_maid/actions/drag_lift.gif" width="200" alt="龙女拎起动作">
-<img src="src/workbuddy_pet/assets/dragon_maid/actions/drag_drop.gif" width="200" alt="龙女放下动作">
+<img src="src/workbuddy_pet/assets/dragon_maid/actions/drag_lift.gif" width="200" alt="龙女 lift animation">
+<img src="src/workbuddy_pet/assets/dragon_maid/actions/drag_drop.gif" width="200" alt="龙女 put-down animation">
 
-### 更清晰的桌面工具界面
+### A clearer desktop tool interface
 
-| 灰白 | 白蓝 | 红白 |
+| Gray and white | White and blue | Red and white |
 | :---: | :---: | :---: |
-| ![灰白窗口](docs/images/window-gray-v0.7.1.png) | ![白蓝窗口](docs/images/window-blue-v0.7.1.png) | ![红白窗口](docs/images/window-red-v0.7.1.png) |
+| ![Gray and white window](docs/images/window-gray-v0.7.1.png) | ![White and blue window](docs/images/window-blue-v0.7.1.png) | ![Red and white window](docs/images/window-red-v0.7.1.png) |
 
-原生界面使用演示数据。窗口常驻显示当前任务、剩余积分、今日消耗和近7天本机趋势；右上角两个按钮分别切回胶囊、打开完整看板。看板保留“概览、用量、角色、设置”四页，关闭后返回所选模式。右键“外观”或设置页可选择灰白、白蓝、红白，独立开启胶囊透明底；积分数字加粗显示。
+The native interface uses demo data. The window always shows the current task, remaining points, today's usage, and the local trend for the last 7 days; the two buttons in the top right switch back to the capsule and open the full dashboard respectively. The dashboard keeps four pages, “概览、用量、角色、设置”, and returns to the selected mode when closed. Right-click “外观” or the settings page lets you choose gray and white, white and blue, or red and white, and independently enable a transparent capsule background; point numbers are shown in bold.
 
-设计参考 [Emil Kowalski 的设计工程指南](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) 与 [Sonner](https://github.com/emilkowalski/sonner)，以 PySide6 独立实现。高频导航与键盘操作即时响应；鼠标展开看板使用短促淡入，并尊重 Windows 的系统动画设置。
+The design references [Emil Kowalski's design engineering guide](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) and [Sonner](https://github.com/emilkowalski/sonner), and is implemented independently with PySide6. Frequent navigation and keyboard actions respond instantly; expanding the dashboard with the mouse uses a short fade-in and respects the Windows system animation settings.
 
-当前正式版为 **v0.7.3**，动画已随程序内置，无需另下素材包。见[版本说明](docs/releases/v0.7.3.md)与[全部发行版本](https://github.com/Yujianrx/workbuddy-desktop-pet/releases)。
+The current stable release is **v0.7.3**, and the animations are built into the program, so no separate asset pack needs to be downloaded. See the [release notes](docs/releases/v0.7.3.md) and [all releases](https://github.com/Yujianrx/workbuddy-desktop-pet/releases).
 
-## 功能特性
+## Features
 
-| 能力 | 你可以做什么 |
+| Capability | What you can do |
 | --- | --- |
-| 任务状态陪伴 | 展示空闲、思考、执行工具、等待回复、等待确认、完成和失败；汇总多个会话，优先提示需要处理的任务。 |
-| 点击与闲置互动 | 左键轮换招手、比心、害羞、惊讶；空闲18–40秒后从当前角色支持的休闲／待机动作中随机选择，避免连续重复；包括新角色的睡觉与鞠躬。重要任务提示优先。 |
-| 胶囊、常驻窗口与看板 | 按需要选择简洁胶囊或常驻小窗口，一次点击打开完整看板；支持拖动、位置记忆、三种配色及胶囊透明底。 |
-| 积分与模型统计 | 分别显示经授权查询的账户剩余积分、本机今日消耗，以及全部／7天／30天的本机模型使用记录。 |
-| 手动签到 | 独立授权后点击签到按钮领取；后台只查询状态，不自动领取，已签到不重复提交。 |
-| 会话直达 | 点击会话名称或聊天入口打开对应 WorkBuddy 对话；没有当前会话时打开主程序。 |
-| 独立置顶与全屏收起 | 桌宠、胶囊／窗口分别设置置顶；前台全屏游戏或全屏应用运行时一起隐藏，退出后自动恢复。 |
-| 五种显示方式 | 桌宠＋胶囊、桌宠＋窗口、桌宠＋积分、仅胶囊、仅窗口；隐藏角色时停止解码，设置会在重启后保留。 |
-| 自制角色 | 导入 ZIP 或文件夹、按动作预览、启用、删除；支持 PNG/APNG、GIF、WebP，可导出内置完整套装副本。 |
-| 更新与连接管理 | 首次连接引导、接入诊断、可选登录自启；正式发布版支持检查更新、校验下载、安装重启与失败回退。 |
+| Task status companionship | Shows idle, thinking, running tools, waiting for reply, waiting for confirmation, completed, and failed; summarizes multiple sessions and prioritizes tasks that need attention. |
+| Click and idle interactions | Left click cycles through waving, making a heart, being shy, and being surprised; after 18–40 seconds of inactivity, it randomly picks from the leisure/idle animations supported by the current character, avoiding immediate repeats; this includes sleeping and bowing for the new characters. Important task alerts take priority. |
+| Capsule, persistent window, and dashboard | Choose a compact capsule or a small persistent window as needed, and open the full dashboard with one click; supports dragging, position memory, three color schemes, and a transparent capsule background. |
+| Points and model statistics | Separately shows the account's remaining points queried with authorization, today's local usage, and local model usage records for all time / 7 days / 30 days. |
+| Manual check-in | After separate authorization, click the check-in button to claim; the background only checks the status, does not claim automatically, and does not submit again if already checked in. |
+| Direct session access | Click a session name or the chat entry to open the corresponding WorkBuddy conversation; if there is no current session, the main program is opened. |
+| Independent always-on-top and fullscreen hiding | Set always-on-top separately for the pet and the capsule/window; when a fullscreen game or fullscreen app runs in the foreground, they hide together and restore automatically after exit. |
+| Five display modes | Pet + capsule, pet + window, pet + points, capsule only, window only; decoding stops when the character is hidden, and settings are kept after restart. |
+| Custom characters | Import a ZIP or folder, preview by animation, enable, and delete; supports PNG/APNG, GIF, and WebP, and can export a copy of the complete built-in set. |
+| Update and connection management | First-connection guide, integration diagnostics, optional start on login; official releases support checking for updates, verifying downloads, installing and restarting, and rolling back on failure. |
 
-**接入范围：** 已在 WorkBuddy 5.9.2 验证主要任务开始、工具调用与完成事件；播放器及状态逻辑支持这些状态，不能据此认定所有 WorkBuddy 版本都会发出对应事件。详见[兼容性记录](docs/compatibility.md)。
+**Integration scope:** The main task start, tool call, and completion events have been verified on WorkBuddy 5.9.2; the player and status logic support these states, but this does not mean that every WorkBuddy version emits the corresponding events. See the [compatibility record](docs/compatibility.md) for details.
 
-## 运行环境
+## Requirements
 
-| 项目 | 要求 |
+| Item | Requirement |
 | --- | --- |
-| 操作系统 | Windows 10 / 11，x64；已验证 Windows 10 22H2，建议使用 Windows 10 22H2 及以上版本。当前不提供 macOS、Linux 或 ARM64 安装包。 |
-| WorkBuddy | 实际任务联动需在同一台电脑安装并登录 WorkBuddy；当前主要接入验证基于5.9.2。 |
-| 程序安装包 | 无需安装 Python；需要完整保留解压目录中的程序、`_internal` 和许可文件。 |
-| 源码运行 | Python 3.12+，依赖 PySide6 Essentials 与 Pillow；推荐使用 Python 3.12 和仓库锁定依赖。 |
-| 网络 | 默认角色与本地界面无需额外下载；GitHub更新、WorkBuddy账户查询及签到需要相应服务可用。 |
+| Operating system | Windows 10 / 11, x64; verified on Windows 10 22H2, and Windows 10 22H2 or later is recommended. No macOS, Linux, or ARM64 packages are provided at present. |
+| WorkBuddy | Actual task linkage requires WorkBuddy to be installed and logged in on the same computer; the current integration verification is mainly based on 5.9.2. |
+| Program installer | No Python installation needed; the program, `_internal`, and license files in the extracted directory must be kept complete. |
+| Running from source | Python 3.12+, depending on PySide6 Essentials and Pillow; Python 3.12 and the repository's locked dependencies are recommended. |
+| Network | The default character and local interface need no extra downloads; GitHub updates, WorkBuddy account queries, and check-in require the corresponding services to be available. |
 
-## 安装与首次连接
+## Installation and first connection
 
-1. 打开[最新发行页](https://github.com/Yujianrx/workbuddy-desktop-pet/releases/latest)，下载 `workbuddy-desktop-pet-0.7.3-windows-x64-setup.exe`。
-2. 运行中文安装向导，默认仅安装到当前用户的程序目录，无需管理员权限。首次安装在同一页确认 WorkBuddy 接入、积分查询、手动签到及可选自启。
-3. 安装完成后启动桌宠。已使用桌宠的用户自动沿用原角色、素材和授权；首次接入需先安装并登录 WorkBuddy。若未检测到或连接失败，设置页会提供重新连接入口。
-4. 在 WorkBuddy **新建任务**验证状态变化；旧会话可能尚未加载插件。若持续没有事件，保存工作后重新打开 WorkBuddy。登录和任务审批仍在 WorkBuddy 中完成。
+1. Open the [latest release page](https://github.com/Yujianrx/workbuddy-desktop-pet/releases/latest) and download `workbuddy-desktop-pet-0.7.3-windows-x64-setup.exe`.
+2. Run the Chinese installation wizard, which by default installs only to the current user's program directory and does not need administrator rights. On first installation, the same page confirms WorkBuddy integration, points queries, manual check-in, and optional auto-start.
+3. Start the pet after installation. Users who already use the pet automatically keep their original character, assets, and authorizations; for the first connection, install and log in to WorkBuddy first. If it is not detected or the connection fails, the settings page provides a reconnect option.
+4. **Create a new task** in WorkBuddy to verify the status changes; old sessions may not have loaded the plugin yet. If there are still no events, save your work and reopen WorkBuddy. Login and task approvals are still done in WorkBuddy.
 
-也保留 `windows-x64.zip` 便携包：完整解压到固定、可写目录，运行其中的 `WorkBuddyDesktopPet.exe`，在首次启动引导完成授权。源码 ZIP 不含可直接运行的 Windows 程序。
+A `windows-x64.zip` portable package is also provided: extract it completely to a fixed, writable directory, run the `WorkBuddyDesktopPet.exe` inside, and complete authorization in the first-launch guide. The source ZIP does not contain a directly runnable Windows program.
 
-首次安装默认不启用登录自启。安装包未做代码签名；可通过同一发行页的 `SHA256SUMS.txt` 核对文件完整性。更多步骤见[Windows使用与构建文档](docs/releasing.md)。
+Auto-start on login is off by default on first installation. The installer is not code-signed; you can verify file integrity with the `SHA256SUMS.txt` on the same release page. See the [Windows usage and build documentation](docs/releasing.md) for more steps.
 
-已有用户可在设置中点击“检查更新”。程序默认在启动后及每6小时检查正式版本，经过用户确认后更新，保留个人设置、授权开关和外部角色。v0.5.1及更早版本没有更新器，首次需手动安装当前版本。下载慢或更新失败时也可从发行页手动安装，见[更新与回退说明](docs/updating.md)。
+Existing users can click “检查更新” in settings. By default, the program checks for official releases after startup and every 6 hours, updates after user confirmation, and keeps personal settings, authorization switches, and external characters. v0.5.1 and earlier have no updater, so the current version must be installed manually the first time. If downloads are slow or an update fails, you can also install manually from the release page; see the [update and rollback guide](docs/updating.md).
 
-## 怎么使用
+## How to use
 
-| 操作 | 效果 |
+| Action | Result |
 | --- | --- |
-| 左键点击人物 | 弹出回应短句，依次播放招手／比心／害羞／惊讶；重要任务提示具有优先级。 |
-| 拖动人物或胶囊 | 移动桌宠或卡片组合；人物隐藏时胶囊可独立拖动；龙女拖动时播放专用拎起／放下动作。 |
-| 点击会话胶囊 | 直接打开统一看板的概览，查看会话、剩余积分和今日消耗。 |
-| 点击会话名称 | 回到 WorkBuddy 对应对话，无当前会话时唤起主程序。 |
-| 右键人物或胶囊 | 打开 WorkBuddy、数据看板、角色、显示、设置或退出。 |
-| “角色”二级菜单 | 直接切换内置或导入角色，也可进入角色页管理素材。 |
-| “显示”二级菜单 | 选择桌宠＋胶囊、桌宠＋窗口、桌宠＋积分、仅胶囊或仅窗口；五个选项互斥；下方可分别开关桌宠置顶、胶囊／窗口置顶及全屏时自动收起。 |
-| 看板右上角“×”或 Esc | 返回所选窗口或胶囊模式，保留人物显隐。 |
-| 窗口右上角两个按钮 | “−”切回胶囊；看板按钮打开完整看板。窗口不会因闲置自动收起。 |
-| “外观”二级菜单 | 选择灰白、白蓝、红白或切换胶囊透明底，即时应用并保存。 |
-| 设置页顶部“保存” | 应用修改并在按钮上反馈结果，滚动页面时仍可操作。 |
-| 设置中的“重置位置” | 回到主屏右下角，并保留当前人物／卡片模式。 |
+| Left-click the character | Shows a short response line and plays waving / making a heart / being shy / being surprised in turn; important task alerts take priority. |
+| Drag the character or capsule | Moves the pet or the card group; the capsule can be dragged independently when the character is hidden; 龙女 plays dedicated lift / put-down animations when dragged. |
+| Click the session capsule | Opens the overview of the unified dashboard directly to view sessions, remaining points, and today's usage. |
+| Click a session name | Returns to the corresponding WorkBuddy conversation, or launches the main program if there is no current session. |
+| Right-click the character or capsule | Opens WorkBuddy, data dashboard, character, display, settings, or quit. |
+| “角色” submenu | Switches directly between built-in or imported characters, or goes to the character page to manage assets. |
+| “显示” submenu | Choose pet + capsule, pet + window, pet + points, capsule only, or window only; the five options are mutually exclusive; below, you can separately toggle always-on-top for the pet, always-on-top for the capsule/window, and automatic hiding in fullscreen. |
+| “×” at the top right of the dashboard, or Esc | Returns to the selected window or capsule mode, keeping the character's visibility. |
+| Two buttons at the top right of the window | “−” switches back to the capsule; the dashboard button opens the full dashboard. The window does not collapse automatically when idle. |
+| “外观” submenu | Choose gray and white, white and blue, or red and white, or toggle the transparent capsule background; applied and saved immediately. |
+| “保存” at the top of the settings page | Applies changes and shows the result on the button, and remains usable while scrolling the page. |
+| “重置位置” in settings | Returns to the bottom right of the main screen, keeping the current character/card mode. |
 
-左侧圆形快捷按钮可设为签到、WorkBuddy官网、自定义 HTTP(S) 网页或刷新。签到与余额分别授权；签到领取只在你点击时触发，超时不会自动重试领取。
+The round shortcut button on the left can be set to check-in, the WorkBuddy website, a custom HTTP(S) page, or refresh. Check-in and balance are authorized separately; claiming a check-in is triggered only when you click, and a timeout does not automatically retry the claim.
 
-### 角色与素材
+### Characters and assets
 
-打开看板“角色”页，选择薄荷星伴、蓝色小鱼或白发龙角女仆，预览动作后点击“启用角色”。也可通过右键“角色”直接切换；导出当前内置套装会保留原GIF与署名清单。
+Open the “角色” page of the dashboard, choose 薄荷星伴, 蓝色小鱼, or 白发龙角女仆, preview the animations, and click “启用角色”. You can also switch directly through the right-click “角色” menu; exporting the current built-in set keeps the original GIFs and the attribution list.
 
-自制素材通过“导入 ZIP／导入文件夹”进入本机角色库，校验后预览并启用；不会修改原文件。旧版 `schema=1/2` 继续兼容，完整长动画使用 `schema=3`，提供15个必填动作，可另加挠头、睡觉、鞠躬（后两项需schema3与0.7.0及以上程序）。尺寸、帧数、停留时长及透明度要求见[素材规范](docs/materials.md)和[JSON Schema](docs/pet-pack.schema.json)。
+Custom assets enter the local character library through “导入 ZIP／导入文件夹”, and are previewed and enabled after validation; the original files are not modified. Older `schema=1/2` remains compatible; complete long animations use `schema=3`, which provides 15 required animations and can optionally add head scratching, sleeping, and bowing (the last two require schema 3 and program version 0.7.0 or later). See the [asset specification](docs/materials.md) and [JSON Schema](docs/pet-pack.schema.json) for size, frame count, frame duration, and transparency requirements.
 
-当前内置薄荷星伴、蓝色小鱼与白发龙角女仆三套完整动作，不再提供旧分件动作或机器人素材模板。外部自导入角色仍可使用，普通程序更新不会强制清空用户角色库。应用、任务栏和托盘保留独立的蓝色小搭子图标，人物切换不会改变应用图标。
+The program currently includes three complete animation sets, 薄荷星伴, 蓝色小鱼, and 白发龙角女仆, and no longer provides the old part-based animations or robot asset templates. Externally imported characters can still be used, and normal program updates do not forcibly clear the user's character library. The app, taskbar, and tray keep a separate blue little buddy icon, and switching characters does not change the app icon.
 
-## 数据与权限
+## Data and permissions
 
-- **任务事件：** Hook只保存事件类型、时间、会话标识及必要的工具分类，不收集提示词、工具参数、文件正文或对话内容。
-- **本机用量：** 从本地可读取的WorkBuddy记录统计，不能视为完整账户账单；未知模型、缺失时间明确标注，不把上下文长度累计为Token消耗。
-- **账户能力：** 余额与签到经独立授权，通过WorkBuddy本机转发；连接票据仅用于本机握手，不上传、不写入桌宠日志。审批和聊天由用户在WorkBuddy内完成。
-- **保存位置：** 默认数据目录为 `%LOCALAPPDATA%/WorkBuddyDesktopPet`，包括设置、导入角色、事件及备份；可用 `--root` 指定独立目录。
+- **Task events:** The Hook saves only the event type, time, session identifier, and the necessary tool category, and does not collect prompts, tool parameters, file contents, or conversation content.
+- **Local usage:** Calculated from WorkBuddy records readable on the local machine, and cannot be treated as a complete account bill; unknown models and missing times are clearly labeled, and context length is not accumulated as token usage.
+- **Account features:** Balance and check-in require separate authorization and go through WorkBuddy's local relay; the connection ticket is used only for the local handshake, is not uploaded, and is not written to the pet's logs. Approvals and chat are done by the user in WorkBuddy.
+- **Storage location:** The default data directory is `%LOCALAPPDATA%/WorkBuddyDesktopPet`, including settings, imported characters, events, and backups; `--root` can specify a separate directory.
 
-## 常见问题
+## FAQ
 
-### 启动后没有任务变化，或一直显示未连接？
+### No task changes after startup, or it always shows disconnected?
 
-先确认WorkBuddy已登录，设置中的程序路径正确，并完成首次插件绑定。再新建任务验证；旧会话未加载插件时，保存工作后重启WorkBuddy。设置内可查看接入诊断；源码用户也可运行 `python launch.py --diagnose`。显示“演示”说明正在使用合成事件，不代表已经连接。
+First confirm that WorkBuddy is logged in, the program path in settings is correct, and the initial plugin binding is complete. Then create a new task to verify; if an old session has not loaded the plugin, save your work and restart WorkBuddy. Integration diagnostics can be viewed in settings; users running from source can also run `python launch.py --diagnose`. Showing “演示” means synthetic events are being used, and does not mean it is connected.
 
-### 游戏或全屏时桌宠会挡住画面吗？
+### Will the pet block the screen during games or fullscreen?
 
-默认开启“全屏时自动收起”：前台独占全屏、无边框全屏游戏及全屏应用会一起隐藏桌宠、胶囊和窗口，退出后恢复原来的显示方式，手动隐藏的人物不会被重新显示。普通最大化和普通窗口化游戏不会触发；不按游戏进程名称猜测。右键“显示”或设置页可关闭，并分别设置桌宠与胶囊／窗口是否置顶。
+“全屏时自动收起” is on by default: foreground exclusive fullscreen, borderless fullscreen games, and fullscreen apps hide the pet, capsule, and window together, and restore the original display mode after exit; a manually hidden character is not shown again. Normal maximization and normal windowed games do not trigger it; it does not guess based on game process names. It can be turned off in the right-click “显示” menu or on the settings page, where you can also separately set whether the pet and the capsule/window are always on top.
 
-胶囊会话区由200缩为150逻辑像素，长标题省略并保留完整悬停提示，积分继续完整加粗显示。
+The capsule's session area was reduced from 200 to 150 logical pixels; long titles are truncated and keep the full tooltip on hover, and points continue to be shown in full and in bold.
 
-### 只看到胶囊或卡片，人物不见了？
+### Only the capsule or card is visible, and the character is gone?
 
-右键胶囊或窗口，在“显示”中选择“桌宠＋胶囊”“桌宠＋窗口”或“桌宠＋积分”。“仅胶囊”和“仅窗口”会保持人物隐藏。位置异常可在设置中“重置位置”；窗口的“−”切回胶囊，不改变人物显隐。
+Right-click the capsule or window, and in “显示” choose “桌宠＋胶囊”, “桌宠＋窗口”, or “桌宠＋积分”. “仅胶囊” and “仅窗口” keep the character hidden. If the position is off, use “重置位置” in settings; the window's “−” switches back to the capsule without changing the character's visibility.
 
-### 为什么显示“积分未启用”或“积分待同步”？
+### Why does it show “积分未启用” or “积分待同步”?
 
-前者需要在设置中独立授权余额查询；后者表示本机WorkBuddy账户转发尚不可用或查询失败。确认登录与连接后点击刷新。程序不使用本机消耗反推余额，因此不会用推算数字替代查询结果。
+The former requires separately authorizing balance queries in settings; the latter means the local WorkBuddy account relay is not yet available or the query failed. After confirming login and connection, click refresh. The program does not infer the balance from local usage, so it will not replace query results with estimated numbers.
 
-### 会自动签到或自动批准任务吗？
+### Will it check in automatically or approve tasks automatically?
 
-不会。签到默认关闭，授权后后台只查状态，领取必须点击；余额授权不会自动打开签到。任务审批仍在WorkBuddy中完成。
+No. Check-in is off by default; after authorization, the background only checks the status, and claiming requires a click; authorizing the balance does not automatically turn on check-in. Task approvals are still done in WorkBuddy.
 
-### 点击聊天为什么打开WorkBuddy？
+### Why does clicking chat open WorkBuddy?
 
-这是当前聊天入口的设计：直接进入WorkBuddy对话。桌宠没有内置聊天输入框或独立模型调用，也无需在桌宠填写模型API密钥。
+This is the current design of the chat entry: it goes directly to the WorkBuddy conversation. The pet has no built-in chat input box or independent model calls, and you do not need to enter a model API key in the pet.
 
-### 更新后还是旧人物，或者GIF导入失败？
+### After an update it is still the old character, or GIF import fails?
 
-更新保留已选择的外部角色；在素材页重新启用“薄荷星伴 · 内置完整动作”即可。新默认包包含70–380ms的原始停留帧，需要v0.6.4及以后；旧程序可能因时长超限拒绝导入。自制包请检查清单、动作数量、透明背景与[格式限制](docs/materials.md)。
+Updates keep the selected external character; re-enable “薄荷星伴 · 内置完整动作” on the assets page. The new default pack contains original frame durations of 70–380 ms and requires v0.6.4 or later; older programs may reject the import because the duration exceeds the limit. For custom packs, check the manifest, number of animations, transparent background, and [format limits](docs/materials.md).
 
-### 下载、更新或程序启动失败怎么办？
+### What if downloading, updating, or starting the program fails?
 
-从本仓库正式发行页重新下载并校验，完整解压，不要单独运行复制出来的exe。自动更新要求安装目录可写；网络失败可手动重试。保留 `_internal`、更新助手和许可文件。较旧Windows版本可能缺少适配的系统组件，详见[Windows说明](docs/releasing.md)；不建议通过关闭系统安全保护解决问题。
+Download again from this repository's official release page and verify it, extract it completely, and do not run a copied exe on its own. Automatic updates require the installation directory to be writable; network failures can be retried manually. Keep `_internal`, the update helper, and the license files. Older Windows versions may lack compatible system components; see the [Windows notes](docs/releasing.md) for details. Turning off system security protection is not recommended as a way to solve problems.
 
-### 如何卸载？
+### How do I uninstall?
 
-安装版可从 Windows“已安装的应用”卸载，自动移除本安装拥有的接入和自启，保留用户设置与角色库。便携版在设置中“移除接入”，如已开启自启先关闭，再退出桌宠、删除解压目录。移除接入只处理本项目配置；遇到用户后续修改产生的冲突不会强制覆盖。默认用户数据目录独立保留，按需自行备份或清理。旧程序回退目录可保留用于恢复，见[更新说明](docs/updating.md)。
+The installed version can be uninstalled from Windows “已安装的应用”; this automatically removes the integration and auto-start owned by this installation and keeps user settings and the character library. For the portable version, use “移除接入” in settings, turn off auto-start first if it is enabled, then quit the pet and delete the extracted directory. Removing the integration only handles this project's configuration; conflicts caused by later user changes are not forcibly overwritten. The default user data directory is kept separately, and you can back it up or clean it up yourself as needed. Rollback directories from older programs can be kept for recovery; see the [update guide](docs/updating.md).
 
-## 源码运行与构建
+## Running from source and building
 
-在Windows上使用Python 3.12，进入仓库目录后执行：
+Use Python 3.12 on Windows, go to the repository directory, and run:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.lock
 
-# 使用独立的演示数据目录预览；不代表真实WorkBuddy联动
+# Preview with a separate demo data directory; does not represent real WorkBuddy linkage
 .\.venv\Scripts\python.exe launch.py --demo --root .\work\demo
 
-# 正常启动，按引导连接WorkBuddy
+# Normal start; follow the guide to connect WorkBuddy
 .\.venv\Scripts\python.exe launch.py
 ```
 
-测试及Windows打包：
+Tests and Windows packaging:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
@@ -189,52 +191,52 @@ python -m venv .venv
 .\.venv\Scripts\python.exe tools\verify_package.py --scratch C:/wb-pet-smoke
 ```
 
-构建产物位于 `dist/`。v0.6.4发布时通过171项回归、冻结程序验证和Windows CI，16段动画均完成100%／150%缩放下至少三轮原生播放检查；后续状态以[GitHub Actions](https://github.com/Yujianrx/workbuddy-desktop-pet/actions)及[兼容性记录](docs/compatibility.md)为准。
+Build output is in `dist/`. When v0.6.4 was released, it passed 171 regression tests, frozen program verification, and Windows CI, and all 16 animations completed at least three rounds of native playback checks at 100% / 150% scaling; for later status, see [GitHub Actions](https://github.com/Yujianrx/workbuddy-desktop-pet/actions) and the [compatibility record](docs/compatibility.md).
 
-## 项目结构
+## Project structure
 
 ```text
 workbuddy-desktop-pet/
-├─ launch.py                     # 程序入口
+├─ launch.py                     # Program entry
 ├─ src/workbuddy_pet/
-│  ├─ cli.py                     # 命令行分派、Hook采集与诊断
-│  ├─ app.py                     # 应用协调、任务与界面联动
-│  ├─ events.py / spool.py       # 事件规整与本地队列
-│  ├─ state.py                   # 多会话状态汇总与提醒去重
-│  ├─ integration.py             # WorkBuddy本地插件安装与移除
-│  ├─ local_data.py              # 本机模型与用量统计
-│  ├─ balance.py / checkin.py    # 独立授权的余额与签到能力
-│  ├─ workbuddy_relay.py          # WorkBuddy本机转发
-│  ├─ materials.py / builtin.py  # 角色校验、角色库与默认套装
-│  ├─ assets/default_pet/        # 薄荷星伴清单及16段GIF
-│  ├─ assets/blue_fish/          # 蓝色小鱼完整动作
-│  ├─ assets/dragon_maid/        # 白发龙角女仆完整动作
-│  ├─ ui/                       # 人物、卡片、素材、设置与后台动画播放
-│  └─ update.py / update_install.ps1  # 校验更新及Windows安装回退
-├─ tests/                       # 合成数据与功能回归
-├─ installer/                   # 当前用户中文安装向导
-├─ tools/                       # Windows构建、冻结验证、素材校验
-├─ docs/                        # 使用、素材、兼容性、版本与设计记录
-├─ LICENSE                      # 程序代码 MIT，不包含角色素材
-├─ licenses/                    # 角色署名与依赖许可
-├─ requirements-dev.lock        # 开发及构建依赖锁定
-└─ pyproject.toml               # 包元数据与运行依赖
+│  ├─ cli.py                     # Command-line dispatch, Hook collection, and diagnostics
+│  ├─ app.py                     # App coordination, task and interface linkage
+│  ├─ events.py / spool.py       # Event normalization and local queue
+│  ├─ state.py                   # Multi-session status summary and alert deduplication
+│  ├─ integration.py             # Install and remove the WorkBuddy local plugin
+│  ├─ local_data.py              # Local model and usage statistics
+│  ├─ balance.py / checkin.py    # Separately authorized balance and check-in features
+│  ├─ workbuddy_relay.py          # WorkBuddy local relay
+│  ├─ materials.py / builtin.py  # Character validation, character library, and default set
+│  ├─ assets/default_pet/        # 薄荷星伴 manifest and 16 GIFs
+│  ├─ assets/blue_fish/          # 蓝色小鱼 complete animations
+│  ├─ assets/dragon_maid/        # 白发龙角女仆 complete animations
+│  ├─ ui/                       # Character, cards, assets, settings, and background animation playback
+│  └─ update.py / update_install.ps1  # Verified updates and Windows install rollback
+├─ tests/                       # Synthetic data and feature regression
+├─ installer/                   # Chinese installer wizard for the current user
+├─ tools/                       # Windows build, frozen verification, asset validation
+├─ docs/                        # Usage, assets, compatibility, versions, and design records
+├─ LICENSE                      # Program code is MIT, does not include character assets
+├─ licenses/                    # Character attribution and dependency licenses
+├─ requirements-dev.lock        # Locked development and build dependencies
+└─ pyproject.toml               # Package metadata and runtime dependencies
 ```
 
-## 文档与反馈
+## Documentation and feedback
 
-[安装与构建](docs/releasing.md) · [更新与回退](docs/updating.md) · [素材制作](docs/materials.md) · [兼容性与实测范围](docs/compatibility.md) · [项目上下文](docs/project-context.md) · [提交问题](https://github.com/Yujianrx/workbuddy-desktop-pet/issues)
+[Installation and building](docs/releasing.md) · [Updates and rollback](docs/updating.md) · [Asset creation](docs/materials.md) · [Compatibility and tested scope](docs/compatibility.md) · [Project context](docs/project-context.md) · [Report an issue](https://github.com/Yujianrx/workbuddy-desktop-pet/issues)
 
-反馈问题时请附Windows版本、WorkBuddy版本、桌宠版本、操作步骤和脱敏截图。请勿上传真实会话、账户票据、API密钥或完整个人数据目录。
+When reporting an issue, please include the Windows version, WorkBuddy version, pet version, steps to reproduce, and redacted screenshots. Please do not upload real sessions, account tickets, API keys, or the complete personal data directory.
 
-## 角色署名与项目说明
+## Character attribution and project notes
 
-程序代码采用 [MIT 许可](LICENSE)，版权 2026 Yujianrx。这份 MIT 只适用于程序代码，不适用于角色图片和动画。
+The program code is under the [MIT License](LICENSE), copyright 2026 Yujianrx. This MIT license applies only to the program code, not to the character images and animations.
 
-默认角色“薄荷星伴”原作者为 **Buddy娘**，采用 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)。本版动作由用户制作提供；内置GIF原字节与时序保留，许可及改动说明见 [NOTICE](NOTICE.md) 和[角色署名](licenses/mint-orbit/NOTICE.txt)。
+The original author of the default character “薄荷星伴” is **Buddy娘**, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). The animations in this version were created and provided by the user; the original bytes and timing of the built-in GIFs are preserved, and the license and change notes are in [NOTICE](NOTICE.md) and the [character attribution](licenses/mint-orbit/NOTICE.txt).
 
-蓝色小鱼和白发龙角女仆由用户授权在本项目中随程序发布。原包没有通用再分发许可，不能把这些图片单独拿到其他项目里使用；其他用途需要另外取得授权。说明见[蓝色小鱼素材说明](licenses/blue-fish/NOTICE.txt)和[龙女署名](src/workbuddy_pet/assets/dragon_maid/ATTRIBUTION.md)。
+蓝色小鱼 and 白发龙角女仆 were authorized by the user for release with the program in this project. The original packages have no general redistribution license, and these images cannot be taken separately for use in other projects; other uses require separate authorization. See the [蓝色小鱼 asset notice](licenses/blue-fish/NOTICE.txt) and the [龙女 attribution](src/workbuddy_pet/assets/dragon_maid/ATTRIBUTION.md).
 
-PySide6、Pillow 等依赖按各自许可分发，随包保留相应说明。
+Dependencies such as PySide6 and Pillow are distributed under their own licenses, and the corresponding notices are kept with the package.
 
-本项目为独立社区项目，与腾讯、WorkBuddy无隶属或背书关系。素材来源和依赖许可见[项目说明](NOTICE.md)。
+This project is an independent community project and is not affiliated with or endorsed by Tencent or WorkBuddy. See the [project notice](NOTICE.md) for asset sources and dependency licenses.
